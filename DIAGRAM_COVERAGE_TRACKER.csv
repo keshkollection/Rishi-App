@@ -1,0 +1,92 @@
+subject,class,chapter_in_app,diagram_count,diagrams,status,review
+Biology,11,The Living World,1,Taxonomic hierarchy (human),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Biological Classification,1,Bacteriophage,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Plant Kingdom,1,Moss life cycle (alternation of generations),Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,11,Mole Concept,1,Mole Conversion Triangle,Covered: cartoon vector diagram,
+Chemistry,11,Redox Reactions,1,Oxidation vs Reduction,Covered: cartoon vector diagram,
+Chemistry,11,Periodic Table,1,Periodic Trends Map,Covered: cartoon vector diagram,
+Chemistry,11,Chemical Bonding,2,Methane: tetrahedral geometry; Water: bent shape and lone pairs,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,11,Units & Dimensions,1,Dimensional Analysis Map,Covered: cartoon vector diagram,
+Physics,12,Dual Nature,1,Photoelectric effect: stopping potential vs frequency,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Atoms,1,Bohr Hydrogen Orbits,Covered: cartoon vector diagram,
+Physics,11,Kinematics,1,Velocity–Time Graph,Covered: cartoon vector diagram,
+Physics,11,Laws of Motion,1,Block on a rough incline,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,11,"Work, Energy and Power",1,PE ↔ KE Energy Bar,Covered: cartoon vector diagram,
+Physics,11,Rotational Motion,1,Torque & Lever Arm,Covered: cartoon vector diagram,
+Physics,11,Gravitation,1,Kepler's Elliptical Orbit,Covered: cartoon vector diagram,
+Physics,11,Properties of Solids and Liquids,1,Stress–Strain Curve,Covered: cartoon vector diagram,
+Physics,11,Thermodynamics (Physics),1,Carnot P–V Cycle,Covered: cartoon vector diagram,
+Physics,11,Kinetic Theory of Gases,1,Maxwell Speed Distribution,Covered: cartoon vector diagram,
+Physics,11,Oscillations and Waves,1,SHM Sine Wave,Covered: cartoon vector diagram,
+Physics,12,Electrostatics,1,Electric dipole field lines,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Current Electricity,1,Wheatstone bridge,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Magnetic Effects of Current and Magnetism,1,Current-carrying solenoid,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Electromagnetic Induction and AC,1,AC Phasor / RLC Triangle,Covered: cartoon vector diagram,
+Physics,12,Electromagnetic Waves,1,Transverse EM Wave,Covered: cartoon vector diagram,
+Physics,12,Optics,1,Refraction through a prism,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Electronic Devices,1,p–n Junction Diode,Covered: cartoon vector diagram,
+Physics,11 & 12,Experimental Skills,1,Vernier Calliper Reading,Covered: cartoon vector diagram,
+Chemistry,11,Atomic Structure,1,s and p orbital shapes,Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,11,Chemical Thermodynamics,1,Exothermic vs Endothermic,Covered: cartoon vector diagram,
+Chemistry,12,Solutions,1,Raoult's Law Ideal Solution,Covered: cartoon vector diagram,
+Chemistry,11,Equilibrium,1,Dynamic Equilibrium Graph,Covered: cartoon vector diagram,
+Chemistry,12,Electrochemistry,1,Daniell cell,Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,12,Chemical Kinetics,2,Energy profile with catalyst; First-order kinetics plot,Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,11 & 12,p-Block Elements,1,p-Block Inert Pair Effect,Covered: cartoon vector diagram,
+Chemistry,12,d- and f-Block Elements,1,d-Orbital Crystal Field Split,Covered: cartoon vector diagram,
+Chemistry,12,Coordination Compounds,1,Octahedral complex [ML6],Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,11,Purification and Characterisation of Organic Compounds,1,Simple Distillation Setup,Covered: cartoon vector diagram,
+Chemistry,11,Some Basic Principles of Organic Chemistry,1,Inductive & Resonance Pull,Covered: cartoon vector diagram,
+Chemistry,11,Hydrocarbons,1,Markovnikov Addition Rule,Covered: cartoon vector diagram,
+Chemistry,12,Organic Compounds Containing Halogens,1,SN2: backside attack,Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,12,Organic Compounds Containing Oxygen,1,Carbonyl Polarity,Covered: cartoon vector diagram,
+Chemistry,12,Organic Compounds Containing Nitrogen,1,Amine Basicity & Lone Pair,Covered: cartoon vector diagram,
+Chemistry,12,Biomolecules (Chemistry),1,Peptide Bond Formation,Covered: cartoon vector diagram,
+Chemistry,11 & 12,Principles Related to Practical Chemistry,1,Flame Test Colours,Covered: cartoon vector diagram,
+Biology,11,Animal Kingdom,1,Radial vs bilateral symmetry,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Structural Organisation in Animals and Plants,1,Simple epithelia,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Cell Structure and Function,2,Plant cell; Mitochondrion,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Plant Physiology,1,Dicot leaf (T.S.),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Human Physiology,1,Human digestive system,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Reproduction,3,Mature embryo sac (angiosperm); Anther (T.S.); Double fertilisation,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Genetics and Evolution,2,Monohybrid cross (F2 Punnett square); Pedigree (autosomal recessive),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Biology and Human Welfare,1,Antibody (H2L2),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Biotechnology and Its Applications,1,Human insulin by rDNA technology,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Ecology and Environment,1,A simple food web,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,11,Motion in a Straight Line,1,Velocity–time graph,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,11,Motion in a Plane,1,Projectile Trajectory,Covered: cartoon vector diagram,
+Physics,11,Solids,1,Young's Modulus Wire Test,Covered: cartoon vector diagram,
+Physics,11,Fluids,1,Bernoulli's Pipe Flow,Covered: cartoon vector diagram,
+Physics,11,Thermal Properties,1,Thermal Expansion Rod,Covered: cartoon vector diagram,
+Physics,12,Moving Charges,1,Circular Motion in B-Field,Covered: cartoon vector diagram,
+Physics,12,Magnetism & Matter,1,Bar Magnet Field Lines,Covered: cartoon vector diagram,
+Physics,12,Ray Optics,1,Convex lens: parallel rays,Covered: cartoon vector diagram,Pending subject-expert review
+Physics,12,Wave Optics,1,Young's double slit,Covered: cartoon vector diagram,Pending subject-expert review
+Chemistry,11,Chemical Equilibrium,1,Reaction Quotient Q vs K,Covered: cartoon vector diagram,
+Chemistry,11,Ionic Equilibrium,1,pH Scale Spectrum,Covered: cartoon vector diagram,
+Chemistry,11,Organic Reaction Mechanism (GOC),1,SN1 vs SN2 Pathway,Covered: cartoon vector diagram,
+Chemistry,12,Alcohols and Phenols,1,Phenol Acidity Resonance,Covered: cartoon vector diagram,
+Chemistry,12,Aldehydes and Ketones,1,Aldol Condensation Flow,Covered: cartoon vector diagram,
+Chemistry,12,Carboxylic Acids,1,Carboxylate Ion Resonance,Covered: cartoon vector diagram,
+Chemistry,12,Amines,1,Hinsberg Test Separation,Covered: cartoon vector diagram,
+Biology,11,Morphology of Flowering Plants,1,Flower (longitudinal section),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Anatomy of Flowering Plants,1,Dicot stem (T.S.),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Cell Cycle and Cell Division,3,Eukaryotic cell cycle; Mitosis stages; Meiosis overview (2n = 2),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Photosynthesis,1,Chloroplast,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Respiration in Plants,2,Glycolysis; Krebs (TCA) cycle,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Plant Growth and Development,1,Apical dominance and auxin,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Breathing and Exchange of Gases,1,Lungs and alveoli,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Body Fluids and Circulation,1,Human heart and blood flow,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Excretory Products and Their Elimination,1,Nephron,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Locomotion and Movement,1,Sarcomere (sliding filament),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Neural Control and Coordination,2,Myelinated neuron; Reflex arc,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,11,Chemical Coordination and Integration,1,Endocrine glands,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Human Reproduction,4,Human sperm; Male reproductive system; Female reproductive system; Menstrual cycle hormones,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Reproductive Health,1,IUD in the uterus,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Molecular Basis of Inheritance,2,DNA replication fork; lac operon (inducer present),Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Evolution,1,Adaptive radiation in Australian marsupials,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Microbes in Human Welfare,1,Sewage treatment,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Biotechnology: Principles and Processes,2,PCR cycle; Cloning vector pBR322,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Organisms and Populations,1,Population growth curves,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Ecosystem,1,Pyramid of energy,Covered: cartoon vector diagram,Pending subject-expert review
+Biology,12,Biodiversity and Conservation,1,Species-area relationship,Covered: cartoon vector diagram,Pending subject-expert review

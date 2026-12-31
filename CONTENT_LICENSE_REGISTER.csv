@@ -1,0 +1,6 @@
+asset_id,asset_name,asset_type,creator_or_owner,source_or_url,license_or_permission,commercial_use_allowed,evidence_location,review_status,notes
+A001,NEET Master Notes Class11-12 PDF,PDF notes,[CONFIRM OWNER],Original project asset,[CONFIRM LICENSE],UNKNOWN,[ADD PERMISSION OR AUTHORSHIP PROOF],BLOCKED,Confirm authorship and commercial rights before selling
+A002,books.json chapter notes,Study notes,[CONFIRM OWNER],Original project asset,[CONFIRM LICENSE],UNKNOWN,[ADD PROVENANCE],BLOCKED,Verify every source and commercial right
+A003,questions.json,Question bank,[CONFIRM OWNER],Original project asset,[CONFIRM LICENSE],UNKNOWN,[ADD PROVENANCE],BLOCKED,Audit structure and independently verify answers/options
+A004,AndroidX Compose dependencies,Software libraries,Respective maintainers,Gradle dependencies,See each upstream license,REVIEW REQUIRED,[GENERATE THIRD-PARTY NOTICES],PENDING,Include notices and comply with licenses
+A005,Launcher icon and branding,Brand assets,[CONFIRM OWNER],Project resources,[CONFIRM LICENSE],UNKNOWN,[ADD OWNERSHIP PROOF],BLOCKED,Check name/logo trademark conflicts

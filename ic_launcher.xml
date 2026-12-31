@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep charcoal brand canvas -->
+    <path android:fillColor="#16151C" android:pathData="M0,0h108v108h-108z"/>
+    <!-- Rounded pastel lavender badge -->
+    <path
+        android:fillColor="#CBB8FF"
+        android:pathData="M30,20h48a10,10 0 0 1 10,10v48a10,10 0 0 1 -10,10h-48a10,10 0 0 1 -10,-10v-48a10,10 0 0 1 10,-10z"/>
+    <!-- Geometric R monogram -->
+    <path
+        android:fillColor="#16151C"
+        android:pathData="M38,34h21c9.5,0 15.5,5.2 15.5,13.5 0,6.1 -3.3,10.5 -8.8,12.3l9.8,14.2h-11.2l-8.4,-12.8h-7.8v12.8h-10.1zM48.1,42.5v10.2h9.8c4,0 6.5,-1.9 6.5,-5.1 0,-3.2 -2.5,-5.1 -6.5,-5.1z"/>
+    <!-- Signature pastel pink spark dot -->
+    <path
+        android:fillColor="#F4B8EF"
+        android:pathData="M78,24m-6,0a6,6 0 1,0 12,0a6,6 0 1,0 -12,0"/>
+</vector>

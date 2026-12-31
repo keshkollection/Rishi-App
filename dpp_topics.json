@@ -1,0 +1,396 @@
+{
+  "The Living World": [
+    "Characteristics of living organisms",
+    "Taxonomy and systematics",
+    "Binomial nomenclature",
+    "Taxonomic hierarchy"
+  ],
+  "Biological Classification": [
+    "Five-kingdom classification",
+    "Monera and archaebacteria",
+    "Fungi",
+    "Viruses, viroids and prions"
+  ],
+  "Plant Kingdom": [
+    "Algae and their classes",
+    "Bryophytes",
+    "Pteridophytes",
+    "Gymnosperms and angiosperms"
+  ],
+  "Mole Concept": [
+    "Mole and Avogadro constant",
+    "Mass–mole–particle conversions",
+    "Gas equation and molar volume",
+    "Stoichiometry and limiting reagent"
+  ],
+  "Redox Reactions": [
+    "Oxidation and reduction",
+    "Oxidising and reducing agents",
+    "Oxidation number rules",
+    "Exceptions and balancing"
+  ],
+  "Periodic Table": [
+    "Atomic and ionic radii",
+    "Ionisation enthalpy",
+    "Electronegativity and electron gain enthalpy",
+    "Periodic trends and metallic character"
+  ],
+  "Chemical Bonding": [
+    "Ionic and covalent bonding",
+    "VSEPR and molecular shape",
+    "Hybridisation",
+    "Sigma, pi and molecular orbital theory"
+  ],
+  "Units & Dimensions": [
+    "SI units and derived units",
+    "Dimensional formulae",
+    "Dimensional analysis",
+    "Errors and significant figures"
+  ],
+  "Dual Nature": [
+    "Photoelectric effect and work function",
+    "Einstein equation and stopping potential",
+    "Intensity and frequency effects",
+    "de Broglie wavelength"
+  ],
+  "Atoms": [
+    "Rutherford model",
+    "Bohr radius and energy",
+    "Electronic transitions",
+    "Hydrogen spectral series"
+  ],
+  "Kinematics": [
+    "Displacement is the change in position; distance is the actual path length",
+    "For constant acceleration: v=u+at, s=ut+½at², v²=u²+2as",
+    "Projectile motion has independent horizontal and vertical components"
+  ],
+  "Laws of Motion": [
+    "Newton’s second law: net external force = rate of change of momentum; for constant mass, F=ma",
+    "Action and reaction are equal, opposite and act on different bodies",
+    "Limiting friction fₛ,max=μₛN; kinetic friction fₖ=μₖN"
+  ],
+  "Work, Energy and Power": [
+    "Work by a constant force W=Fs cosθ",
+    "Work-energy theorem: net work = change in kinetic energy, Wnet=ΔK",
+    "Mechanical energy K+U remains constant when only conservative forces do work"
+  ],
+  "Rotational Motion": [
+    "Torque τ = rF sinθ; angular momentum L=Iω for a rigid body rotating about a fixed axis",
+    "Rotational dynamics: τnet=Iα",
+    "Parallel-axis theorem I=Icm+Md²; perpendicular-axis theorem for a plane lamina Iz=Ix+Iy"
+  ],
+  "Gravitation": [
+    "Newton’s law: F=Gm₁m₂/r²; gravitational field is attractive",
+    "Near Earth’s surface g=GM/R²; at height h, g decreases approximately as 1/(R+h)²",
+    "Orbital speed v=√(GM/r); escape speed from a planet’s surface vₑ=√(2GM/R)"
+  ],
+  "Properties of Solids and Liquids": [
+    "Stress = force/area; strain = change in dimension/original dimension; Young’s modulus = stress/longitudinal st",
+    "Fluid pressure at depth h: P=P₀+ρgh; Pascal’s law transmits pressure equally in an enclosed fluid",
+    "Bernoulli equation: P+½ρv²+ρgh = constant along a streamline for ideal flow",
+    "Surface tension is force per unit length; capillary rise h=2Tcosθ/(ρgr)"
+  ],
+  "Thermodynamics (Physics)": [
+    "Zeroth law establishes thermal equilibrium and defines temperature",
+    "First law: ΔQ=ΔU+W, where W is work done by the system",
+    "For an ideal gas in an isothermal process ΔU=0; in an adiabatic process Q=0"
+  ],
+  "Kinetic Theory of Gases": [
+    "Ideal-gas equation PV=nRT; average translational kinetic energy per molecule = 3kT/2",
+    "vrms=√(3RT/M)=√(3kT/m)",
+    "Equipartition gives energy ½kT per quadratic degree of freedom per molecule"
+  ],
+  "Oscillations and Waves": [
+    "SHM acceleration a=−ω²x; displacement x=A sin(ωt+φ) or equivalent cosine form",
+    "Spring-mass period T=2π√(m/k); simple pendulum (small angle) T=2π√(l/g)",
+    "Wave speed v=fλ; in a stretched string v=√(T/μ)"
+  ],
+  "Electrostatics": [
+    "Coulomb law and superposition",
+    "Electric field and field lines",
+    "Electric potential and dipole",
+    "Gauss law and conductors"
+  ],
+  "Current Electricity": [
+    "I=dq/dt; Ohm’s law V=IR for an ohmic conductor at constant physical conditions",
+    "Rseries=R₁+R₂+…; 1/Rparallel=1/R₁+1/R₂+…",
+    "Electrical power P=VI=I²R=V²/R; cell terminal voltage V=E−Ir while discharging"
+  ],
+  "Magnetic Effects of Current and Magnetism": [
+    "Magnetic force on a moving charge F=q(v×B); magnitude |F|=|q|vBsinθ",
+    "Force on a straight current-carrying conductor F=BILsinθ; torque on a current loop τ=NIABsinθ",
+    "A solenoid’s field inside is approximately uniform; magnetic materials are dia-, para- or ferromagnetic"
+  ],
+  "Electromagnetic Induction and AC": [
+    "Faraday law: induced emf = −dΦB/dt; Lenz law gives the opposing direction",
+    "For sinusoidal AC, Irms=I₀/√2 and Vrms=V₀/√2",
+    "In series LCR, resonance occurs when XL=XC; impedance is minimum and current maximum"
+  ],
+  "Electromagnetic Waves": [
+    "Electromagnetic waves are transverse and can travel through vacuum at c≈3×10⁸ m s⁻¹",
+    "In vacuum c=fλ; the EM spectrum ordered by increasing frequency is radio, microwave, infrared, visible, ultrav",
+    "Energy of a photon E=hf"
+  ],
+  "Optics": [
+    "Mirror formula 1/f=1/v+1/u; magnification m=−v/u for spherical mirrors (Cartesian sign convention)",
+    "Snell law n₁sin i=n₂sin r; total internal reflection requires light from denser to rarer medium and i greater ",
+    "Lens formula 1/f=1/v−1/u; power P=1/f (f in metres); YDSE fringe width β=λD/d"
+  ],
+  "Electronic Devices": [
+    "An n-type semiconductor has electrons as majority carriers; a p-type has holes as majority carriers",
+    "A p-n junction conducts strongly in forward bias and weakly in reverse bias (before breakdown)",
+    "A Zener diode is used in reverse breakdown for voltage regulation; logic gates process binary inputs"
+  ],
+  "Experimental Skills": [
+    "Vernier least count = value of one main-scale division / number of vernier divisions (for a standard direct ve",
+    "Screw-gauge least count = pitch / number of circular-scale divisions",
+    "A metre bridge works on Wheatstone bridge balance; at balance, ratio of resistances equals ratio of wire lengt"
+  ],
+  "Atomic Structure": [
+    "de Broglie relation λ=h/mv; Heisenberg uncertainty: ΔxΔp≥h/4π",
+    "Four quantum numbers describe an electron: n, l, mₗ and mₛ",
+    "Aufbau, Pauli and Hund rules govern electronic configuration"
+  ],
+  "Chemical Thermodynamics": [
+    "First law: ΔU=q+w when w is work done on the system (chemistry sign convention)",
+    "At constant pressure, qₚ=ΔH; at constant volume, qᵥ=ΔU",
+    "ΔG=ΔH−TΔS; at constant T,P, ΔG<0 indicates spontaneity"
+  ],
+  "Solutions": [
+    "Molarity M=moles of solute/litre of solution; molality m=moles of solute/kg of solvent",
+    "Raoult law for ideal solution: pᵢ=xᵢpᵢ°",
+    "Colligative properties depend on number of solute particles: ΔTb=Kb m, ΔTf=Kf m, π=CRT (dilute solution)"
+  ],
+  "Equilibrium": [
+    "At dynamic equilibrium, forward and reverse reaction rates are equal; concentrations remain constant",
+    "For aA+bB⇌cC+dD, Kc=[C]^c[D]^d/[A]^a[B]^b; pure solids and liquids are omitted",
+    "pH=−log[H⁺]; at 25°C, Kw=[H⁺][OH⁻]=10⁻¹⁴"
+  ],
+  "Electrochemistry": [
+    "In a galvanic cell, oxidation occurs at anode and reduction at cathode; electrons flow anode to cathode extern",
+    "E°cell=E°cathode−E°anode; ΔG°=−nFE°cell",
+    "Nernst equation at 298 K: E=E°−(0.0591/n)log Q"
+  ],
+  "Chemical Kinetics": [
+    "Rate law is determined experimentally; rate=k[A]^m[B]^n and overall order=m+n",
+    "First-order integrated law: k=(2.303/t)log(a/(a−x)); t½=0.693/k",
+    "Arrhenius equation k=Ae^(−Ea/RT)"
+  ],
+  "p-Block Elements": [
+    "p-block elements have their differentiating electron entering a p-subshell; groups 13–18 belong here",
+    "Inert pair effect is the tendency of ns² electrons to remain non-bonding in heavier p-block elements",
+    "Oxidation states and acidic/basic character of oxides vary across and down p-block groups"
+  ],
+  "d- and f-Block Elements": [
+    "Transition elements have partially filled d-subshells in atoms or common ions",
+    "Many transition-metal ions are coloured and paramagnetic due to d-electron transitions/unpaired electrons",
+    "Lanthanoid contraction is the gradual decrease in size across lanthanoids due to poor shielding by 4f electron"
+  ],
+  "Coordination Compounds": [
+    "Coordination number and oxidation state",
+    "Ligands and denticity",
+    "IUPAC nomenclature",
+    "Isomerism"
+  ],
+  "Purification and Characterisation of Organic Compounds": [
+    "Crystallisation purifies solids based on differences in solubility with temperature",
+    "Distillation separates liquids using differences in boiling points; chromatography separates by differential d",
+    "Lassaigne’s test converts covalently bonded extra elements into ionic sodium salts for detection"
+  ],
+  "Some Basic Principles of Organic Chemistry": [
+    "Carbon is tetravalent and forms covalent bonds; organic compounds are classified by carbon skeleton and functi",
+    "Homolytic cleavage forms free radicals; heterolytic cleavage forms ions",
+    "Inductive effect travels through sigma bonds; resonance delocalises electrons through conjugated p orbitals"
+  ],
+  "Hydrocarbons": [
+    "Alkanes are saturated; alkenes contain C=C; alkynes contain C≡C; aromatic compounds have conjugated cyclic π s",
+    "Markovnikov addition places H on the carbon already bearing more H atoms in an unsymmetrical alkene (usual ion",
+    "Benzene undergoes electrophilic aromatic substitution; nitration uses nitrating mixture"
+  ],
+  "Organic Compounds Containing Halogens": [
+    "C–X bond is polar; carbon is electrophilic and can undergo nucleophilic substitution",
+    "SN1 rate depends on substrate concentration; SN2 rate depends on substrate and nucleophile concentrations",
+    "Some halogen compounds have environmental impacts; DDT and many freons are persistent pollutants"
+  ],
+  "Organic Compounds Containing Oxygen": [
+    "Alcohols contain R–OH, phenols have –OH directly on an aromatic ring, and ethers contain R–O–R′",
+    "Aldehydes and ketones contain carbonyl group; aldehydes are generally more reactive towards nucleophilic addit",
+    "Carboxylic acids are acidic because the carboxylate conjugate base is resonance stabilised"
+  ],
+  "Organic Compounds Containing Nitrogen": [
+    "Amines are derivatives of ammonia in which one or more H atoms are replaced by alkyl/aryl groups",
+    "Primary, secondary and tertiary amines contain one, two and three carbon groups attached to nitrogen respectiv",
+    "Aromatic primary amines form diazonium salts with nitrous acid at low temperature"
+  ],
+  "Biomolecules (Chemistry)": [
+    "Carbohydrates include monosaccharides, oligosaccharides and polysaccharides",
+    "Amino acids join through peptide bonds to form polypeptides and proteins",
+    "DNA contains deoxyribose and thymine; RNA contains ribose and uracil"
+  ],
+  "Principles Related to Practical Chemistry": [
+    "Functional-group tests use characteristic chemical reactions to identify alcohol/phenol, carbonyl, carboxyl an",
+    "Acid-base titration uses a suitable indicator whose transition range overlaps the equivalence-region pH change",
+    "Salt analysis identifies cations and anions through selective precipitation, complex formation and gas evoluti"
+  ],
+  "Animal Kingdom": [
+    "Animal classification uses level of organisation, symmetry, germ layers, coelom, segmentation and notochord",
+    "A true coelom is a body cavity completely lined by mesoderm; pseudocoelom is not completely lined",
+    "Chordates possess notochord, dorsal hollow nerve cord, pharyngeal gill slits and post-anal tail at some stage"
+  ],
+  "Structural Organisation in Animals and Plants": [
+    "Meristematic tissues divide actively; permanent tissues are differentiated and usually lose the capacity to di",
+    "Root, stem and leaf modifications are adaptations for functions such as storage, support, climbing and protect",
+    "Plant families are identified using floral characters such as symmetry, ovary position, aestivation, placentat"
+  ],
+  "Cell Structure and Function": [
+    "Cell is the basic structural and functional unit of life; prokaryotes lack a membrane-bound nucleus",
+    "Mitochondria and plastids are semi-autonomous organelles with their own DNA and ribosomes",
+    "Mitosis produces two genetically similar daughter cells; meiosis reduces chromosome number and creates variati"
+  ],
+  "Plant Physiology": [
+    "Light reactions occur in thylakoid membranes; Calvin cycle occurs in chloroplast stroma",
+    "C₄ plants initially fix CO₂ into a four-carbon compound using PEP carboxylase",
+    "Glycolysis occurs in cytoplasm; Krebs cycle in mitochondrial matrix; ETS on inner mitochondrial membrane"
+  ],
+  "Human Physiology": [
+    "Alveoli provide a large, thin, moist surface for gas exchange; O₂ diffuses into blood and CO₂ into alveoli",
+    "Human heart shows double circulation: pulmonary and systemic circuits",
+    "Nephron forms urine by glomerular filtration, selective reabsorption and tubular secretion"
+  ],
+  "Reproduction": [
+    "Double fertilisation in angiosperms includes syngamy and triple fusion",
+    "Human spermatogenesis occurs in seminiferous tubules; oogenesis begins before birth and proceeds in stages",
+    "Reproductive health includes contraception, prevention of STIs and informed healthcare"
+  ],
+  "Genetics and Evolution": [
+    "Mendel’s law of segregation states that allele pairs separate during gamete formation",
+    "DNA replication is semiconservative; each daughter DNA molecule contains one parental and one newly synthesise",
+    "Hardy–Weinberg equilibrium: p²+2pq+q²=1 for two alleles"
+  ],
+  "Biology and Human Welfare": [
+    "Innate immunity is non-specific; acquired immunity is specific and can develop memory",
+    "Antibiotics act against bacteria, not viruses",
+    "Microbes are used in food processing, industrial production, sewage treatment, biogas and biological control"
+  ],
+  "Biotechnology and Its Applications": [
+    "Recombinant DNA technology joins DNA fragments from different sources using enzymes and vectors",
+    "PCR amplifies a selected DNA segment through denaturation, primer annealing and extension",
+    "Bt crops express insecticidal Cry proteins derived from Bacillus thuringiensis"
+  ],
+  "Ecology and Environment": [
+    "Population interactions include mutualism (+/+), competition (−/−), predation (+/−), parasitism (+/−) and comm",
+    "Energy flow in an ecosystem is unidirectional; only a fraction transfers to the next trophic level",
+    "Biodiversity includes genetic, species and ecosystem diversity"
+  ],
+  "Motion in a Straight Line": [
+    "Position, displacement and distance are different quantities"
+  ],
+  "Motion in a Plane": [
+    "Vector components are resolved along mutually perpendicular axes"
+  ],
+  "Solids": [
+    "Stress is restoring force per unit area; strain is fractional deformation"
+  ],
+  "Fluids": [
+    "Pressure in a static fluid increases with depth: P=P₀+ρgh"
+  ],
+  "Thermal Properties": [
+    "Heat is energy transferred due to temperature difference; temperature measures thermal state"
+  ],
+  "Moving Charges": [
+    "Magnetic force on a moving charge is F=q(v×B)"
+  ],
+  "Magnetism & Matter": [
+    "Magnetic field lines form closed loops and never intersect"
+  ],
+  "Ray Optics": [
+    "Use a consistent sign convention in mirror and lens formulae"
+  ],
+  "Wave Optics": [
+    "Interference is redistribution of intensity due to superposition of coherent waves"
+  ],
+  "Chemical Equilibrium": [
+    "At equilibrium, forward and reverse reaction rates are equal; concentrations need not be equal"
+  ],
+  "Ionic Equilibrium": [
+    "pH=−log[H⁺] for dilute aqueous solutions"
+  ],
+  "Organic Reaction Mechanism (GOC)": [
+    "Inductive effect operates through sigma bonds and decreases with distance"
+  ],
+  "Alcohols and Phenols": [
+    "Phenols are more acidic than ordinary alcohols because phenoxide ion is resonance-stabilised"
+  ],
+  "Aldehydes and Ketones": [
+    "The carbonyl carbon is electrophilic because the C=O bond is polar"
+  ],
+  "Carboxylic Acids": [
+    "Carboxylic acids are acidic because the carboxylate conjugate base is resonance-stabilised"
+  ],
+  "Amines": [
+    "Amines are basic because nitrogen has a lone pair available for protonation"
+  ],
+  "Morphology of Flowering Plants": [
+    "A flower is a modified shoot specialised for sexual reproduction"
+  ],
+  "Anatomy of Flowering Plants": [
+    "Xylem mainly conducts water and minerals; phloem translocates organic solutes"
+  ],
+  "Cell Cycle and Cell Division": [
+    "Interphase includes G₁, S and G₂; DNA replication occurs in S phase"
+  ],
+  "Photosynthesis": [
+    "Light reactions occur in thylakoid membranes; the Calvin cycle occurs in the stroma"
+  ],
+  "Respiration in Plants": [
+    "Glycolysis occurs in the cytoplasm and converts glucose to pyruvate"
+  ],
+  "Plant Growth and Development": [
+    "Growth is irreversible increase in size, mass or cell number"
+  ],
+  "Breathing and Exchange of Gases": [
+    "Gas exchange occurs by diffusion down partial-pressure gradients"
+  ],
+  "Body Fluids and Circulation": [
+    "The human heart has four chambers and shows double circulation"
+  ],
+  "Excretory Products and Their Elimination": [
+    "The nephron is the structural and functional unit of the kidney"
+  ],
+  "Locomotion and Movement": [
+    "Skeletal muscle contraction follows the sliding filament model"
+  ],
+  "Neural Control and Coordination": [
+    "A nerve impulse is an electrochemical signal involving changes in membrane potential"
+  ],
+  "Chemical Coordination and Integration": [
+    "Endocrine glands release hormones into blood to act on target tissues"
+  ],
+  "Human Reproduction": [
+    "Fertilisation in humans normally occurs at the ampullary-isthmic junction of the oviduct"
+  ],
+  "Reproductive Health": [
+    "Reproductive health includes physical, emotional, behavioural and social well-being"
+  ],
+  "Molecular Basis of Inheritance": [
+    "DNA replication is semiconservative"
+  ],
+  "Evolution": [
+    "Evolution involves heritable changes in populations across generations"
+  ],
+  "Microbes in Human Welfare": [
+    "Microorganisms are used in food production, industry, sewage treatment and biocontrol"
+  ],
+  "Biotechnology: Principles and Processes": [
+    "Restriction enzymes cut DNA at specific recognition sequences"
+  ],
+  "Organisms and Populations": [
+    "Population attributes include density, natality, mortality and age distribution"
+  ],
+  "Ecosystem": [
+    "Energy flow through an ecosystem is unidirectional"
+  ],
+  "Biodiversity and Conservation": [
+    "Biodiversity exists at genetic, species and ecosystem levels"
+  ]
+}

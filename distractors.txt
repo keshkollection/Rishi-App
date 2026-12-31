@@ -1,0 +1,199 @@
+characteristics of living organisms|Growth by itself is a sufficient defining property of all living organisms|Every living organism is able to reproduce|Metabolic reactions occur in non-living crystals as they do in cells
+the scope of taxonomy|Taxonomy deals only with naming organisms and excludes classification|Taxonomy is the study of the functions of organs|Taxonomy includes only the study of fossils
+binomial nomenclature|Binomial nomenclature uses the family name followed by the genus name|In a scientific name the specific epithet is written before the genus|Binomial names consist of the order and the species
+the order of taxonomic hierarchy|Kingdom > Class > Phylum/Division > Order > Family > Genus > Species|Kingdom > Phylum/Division > Order > Class > Family > Genus > Species|Kingdom > Phylum/Division > Class > Family > Order > Genus > Species
+five-kingdom classification|Carolus Linnaeus proposed the five-kingdom classification in 1969|Whittaker's five kingdoms include Viruses as a separate kingdom|Whittaker placed bacteria in the kingdom Protista
+viruses, viroids and prions|A viroid consists of DNA enclosed in a protein coat|A prion is an infectious RNA molecule|Viruses multiply freely outside living cells
+algae|Algae are mainly terrestrial plants with true roots|Algae are heterotrophs lacking chlorophyll|Algae possess well-developed vascular tissues
+the nickname of bryophytes|Pteridophytes are called amphibians of the plant kingdom|Bryophytes are seed-bearing vascular plants|Bryophytes need no water for fertilisation
+pteridophytes|Bryophytes are the first terrestrial plants with vascular tissues|Pteridophytes bear naked seeds|Pteridophytes lack xylem and phloem
+gymnosperms and angiosperms|Angiosperms bear naked ovules while gymnosperms enclose seeds in fruits|Gymnosperms produce flowers and true fruits|Both gymnosperms and angiosperms lack seeds
+the mole|One mole contains 6.022 × 10²² specified elementary entities|One mole always occupies 22.4 L under every condition|One mole of any substance has a mass of 12 g
+the ideal gas equation|For an ideal gas, PT = nRV|For an ideal gas, P = nRTV|For an ideal gas, PV = RT/n
+the limiting reagent|The limiting reagent is the one left over after the reaction|The limiting reagent is always the one with the smaller mass|The excess reagent decides the maximum amount of product
+oxidation and reduction|Oxidation is gain of electrons; reduction is loss of electrons|Oxidation and reduction both involve loss of electrons|Reduction is an increase in oxidation number
+oxidising and reducing agents|An oxidising agent gets oxidised during the reaction|A reducing agent gets reduced while reducing another species|An oxidising agent donates electrons to the other species
+oxidation number sums|Sum of oxidation numbers is zero in every polyatomic ion|Sum of oxidation numbers in a neutral compound equals its number of atoms|Sum of oxidation numbers in an ion is always −1
+atomic radius trends|Across a period atomic radius generally increases|Down a group atomic radius generally decreases|Atomic radius stays constant across a period
+ionisation enthalpy trends|First ionisation enthalpy generally decreases across a period|First ionisation enthalpy generally increases down a group|Ionisation enthalpy is the energy released when an atom gains an electron
+electron gain enthalpy of halogens|Fluorine has more negative electron gain enthalpy than chlorine|Iodine has the most negative electron gain enthalpy among halogens|Fluorine and chlorine have positive electron gain enthalpies
+hydrogen bonding|Hydrogen bonding occurs whenever a compound contains any C–H bond|Hydrogen bonding needs hydrogen attached to a metal atom|A hydrogen bond is stronger than a typical covalent bond
+hybridisation and geometry|sp = tetrahedral, sp² = linear, sp³ = trigonal planar|sp = trigonal planar, sp² = tetrahedral, sp³ = linear|sp = bent, sp² = linear, sp³ = square planar
+magnetism of O₂|O₂ is diamagnetic according to molecular orbital theory|O₂ has no unpaired electrons in molecular orbital theory|O₂ has a bond order of one according to molecular orbital theory
+SI base units|SI has five base units, with newton and joule among them|The SI base unit of electric charge is the coulomb|The SI base unit of temperature is degree Celsius
+dimensions of force and energy|Force is [M L² T⁻²] and energy is [M L T⁻²]|Force is [M L T⁻¹] and energy is [M L² T⁻³]|Force and energy have identical dimensional formulae
+significant figures|Significant figures indicate only the size of the unit used|Adding trailing zeros never changes measurement precision|All zeros in a number are always significant
+Einstein's photoelectric equation|Kmax = hν + φ|Kmax = φ − hν|Kmax = h/ν − φ
+intensity and frequency in the photoelectric effect|Maximum kinetic energy increases with light intensity|Photoelectric current is independent of light intensity|Emission occurs below threshold frequency if intensity is high
+de Broglie wavelength|de Broglie wavelength λ = p/h|de Broglie wavelength λ = hp|de Broglie wavelength λ = h/p²
+Rutherford's scattering experiment|It showed positive charge spread uniformly through the atom|It discovered the electron|It showed that electrons occupy quantised orbits
+the Bohr radius|Bohr radius varies as n/Z²|Bohr radius varies as Z/n²|Bohr radius is independent of n
+hydrogen spectral series|Lyman n₁=2, Balmer n₁=1, Paschen n₁=3|Series are named by the initial level of the transition|The Balmer series lies entirely in the ultraviolet region
+displacement and distance|Displacement is the actual path length; distance is change in position|Distance can be negative while displacement cannot|The magnitude of displacement is always greater than distance
+equations of uniform acceleration|v=u+at², s=ut+at², v²=u²+as|v=u+at, s=ut+at², v²=u²−2as for all motion|These equations hold for any time-varying acceleration
+components of projectile motion|Horizontal velocity of an ideal projectile increases with time|Vertical acceleration is zero at all points|Horizontal and vertical motions of a projectile depend on each other
+Newton's second law|Net force equals the rate of change of kinetic energy|F=ma holds for a body of changing mass without modification|Net force equals mass divided by acceleration
+action and reaction forces|Action and reaction act on the same body and cancel|Reaction is smaller than action for a heavier body|Reaction starts some time after the action
+friction|Limiting friction equals μₛ divided by N|Kinetic friction is generally greater than limiting friction|Static friction always equals μₛN
+work by a constant force|W=Fs sinθ|W=F/(s cosθ)|W=Fs tanθ
+the work-energy theorem|Net work equals change in momentum|Net work equals change in potential energy for every force|Net work is always equal to total kinetic energy
+conservation of mechanical energy|K+U stays constant even when friction does work|Kinetic energy alone is always constant|K−U is the conserved mechanical energy
+torque and angular momentum|τ = rF cosθ and L = I/ω|τ = F/r and L = Iω²|Torque is a scalar equal to angular momentum
+rotational dynamics|τnet = Iω|τnet = Mα|τnet = I/α
+axis theorems of moment of inertia|Parallel-axis theorem is I=Icm−Md²|Perpendicular-axis theorem applies to any three-dimensional body|Perpendicular-axis theorem for a lamina is Iz=Ix−Iy
+the law of gravitation|F=Gm₁m₂/r|F=Gm₁m₂r²|Gravitational force between two masses can be repulsive
+variation of g|g = GM/R at Earth's surface|g increases with height above the surface|g at height h varies as (R+h)²
+orbital and escape speed|v=√(2GM/r) for orbit and √(GM/R) for escape|Escape speed equals orbital speed near the surface|Escape speed depends on the mass of the escaping body
+stress, strain and Young's modulus|Young's modulus = strain/stress|Stress = force × area|Strain has the unit of pascal
+fluid pressure and Pascal's law|Pressure at depth h is P=P₀−ρgh|Pascal's law states pressure changes are lost in an enclosed fluid|Fluid pressure at a depth depends on container shape
+Bernoulli's equation|P+ρv+ρh = constant|Pressure is highest where ideal horizontal flow is fastest|Bernoulli's equation applies to highly viscous turbulent flow
+surface tension and capillarity|Surface tension is force per unit area|Capillary rise h = 2Tr/(ρg cosθ)|Capillary rise is larger in a wider tube
+the zeroth law|Zeroth law states that energy is conserved|Zeroth law defines entropy|Zeroth law states heat flows from cold to hot
+the first law of thermodynamics (physics)|ΔQ=ΔU−W, where W is work done by the system|ΔU=ΔQ+W, where W is work done by the system|ΔQ=W for every process
+isothermal and adiabatic processes|For an ideal gas ΔU=0 in an adiabatic process|Q=0 in an isothermal expansion|Temperature of an ideal gas stays constant in every adiabatic process
+kinetic theory of an ideal gas|Average translational kinetic energy per molecule = kT/2|Average translational kinetic energy per molecule = 3RT/2|Average molecular kinetic energy is proportional to pressure only
+equipartition of energy|Each quadratic degree of freedom has energy kT per molecule|Each degree of freedom has energy 3kT/2 per molecule|Equipartition energy is independent of temperature
+SHM equations|SHM acceleration a=+ω²x|SHM acceleration is independent of displacement|SHM velocity is maximum at the extreme positions
+oscillation periods|Spring-mass period T=2π√(k/m)|Simple pendulum period T=2π√(g/l)|Small-angle pendulum period depends on bob mass
+wave speed|Wave speed v=f/λ|Speed on a stretched string is √(μ/T)|Wave speed on a string is independent of tension
+Coulomb's law|Coulomb force varies as 1/r|Like charges attract and unlike charges repel|Coulomb force is proportional to abs(q₁+q₂)/r²
+electric field and potential|E=Fq₀ and V=q₀/W|Electric field points from lower to higher potential|Electric potential is a vector quantity
+Gauss's law and capacitance|∮E·dA=q_enclosed×ε₀|Parallel-plate capacitance C=εd/A|Charges outside a closed surface add to its net flux
+current and Ohm's law|I=dt/dq|Ohm's law V=I/R|Every conducting device obeys Ohm's law
+series and parallel resistance|1/Rseries=1/R₁+1/R₂+…|Rparallel=R₁+R₂+…|Equivalent parallel resistance exceeds the largest resistance
+electrical power and terminal voltage|P=V/I and V=E+Ir while discharging|P=I²/R|Terminal voltage equals emf for any current through a real cell
+magnetic force on a charge|F=q(v·B) with magnitude abs(q)vBcosθ|Magnetic force does positive work and speeds up the charge|A charge at rest experiences the force qvB
+force on a conductor and torque on a loop|F=BILcosθ and τ=NIAB cosθ for θ between field and area vector|Force on the conductor is B/(IL)|Torque on a current loop is independent of the number of turns
+solenoids and magnetic materials|The field inside an ideal long solenoid is zero|Diamagnetic materials are strongly attracted by magnets|Ferromagnetism persists at every temperature
+Faraday's and Lenz's laws|Induced emf = +dΦB/dt, aiding the change in flux|Induced emf equals magnetic flux itself|A constant flux induces a large emf
+rms values of AC|Irms=I₀/2 and Vrms=V₀/2|Irms=I₀√2 and Vrms=V₀√2|The rms current over a cycle is zero
+series LCR resonance|At resonance impedance is maximum and current minimum|Resonance occurs when R=XL|At resonance XL+XC=0
+the nature of electromagnetic waves|Electromagnetic waves are longitudinal|Electromagnetic waves require a material medium|In vacuum, different EM waves travel at different speeds
+the electromagnetic spectrum|c=f/λ, with gamma rays having the lowest frequency|Increasing frequency: gamma, X-ray, ultraviolet, visible, infrared, microwave, radio|Increasing frequency: radio, infrared, microwave, visible, ultraviolet, gamma, X-ray
+photon energy|E=h/f|E=hλ|E=f/h
+spherical mirror formulae|1/f=1/v−1/u and m=v/u|f=u+v and m=−u/v|1/f=1/u−1/v and m=−uv
+refraction and total internal reflection|n₁cos i=n₂cos r|Total internal reflection needs light going from rarer to denser medium|Total internal reflection occurs at angles below the critical angle
+lens formulae and fringe width|Lens formula 1/f=1/v+1/u and power P=f|YDSE fringe width β=λd/D|Fringe width decreases as wavelength increases
+n-type and p-type semiconductors|An n-type semiconductor has holes as majority carriers|A p-type semiconductor has a net positive charge|Doping removes all charge carriers from a semiconductor
+the p-n junction|A p-n junction conducts strongly in reverse bias|Forward bias widens the depletion layer|A p-n junction obeys Ohm's law in both directions
+Zener diodes and logic gates|A Zener diode regulates voltage only in forward bias|Logic gates process continuously varying analogue inputs|A Zener diode is destroyed by any reverse breakdown
+Vernier least count|Least count = main-scale division × number of vernier divisions|Least count equals one main-scale division|Least count = number of vernier divisions / main-scale division
+screw gauge least count|Least count = pitch × number of circular divisions|Least count = number of circular divisions / pitch|Least count equals the pitch
+the metre bridge|A metre bridge works on the potentiometer emf principle only|At balance the galvanometer shows maximum deflection|At balance the ratio of resistances equals the ratio of squared wire lengths
+de Broglie and Heisenberg relations|λ=mv/h and ΔxΔp≤h/4π|λ=h/m²v and Δx/Δp≥h|Heisenberg's principle allows exact position and momentum together
+quantum numbers|Three quantum numbers describe an electron completely: n, l and mₗ|Quantum numbers are n, l, mₗ and atomic mass|The value of l can be equal to n
+rules of electronic configuration|Only the Aufbau rule governs electronic configuration|Pauli's principle allows two electrons with all four quantum numbers equal|Hund's rule pairs electrons before filling degenerate orbitals singly
+the first law in chemistry|ΔU=q−w when w is work done on the system|ΔU=w−q when w is work done on the system|ΔU=q×w
+heat at constant pressure and volume|qₚ=ΔU and qᵥ=ΔH|qₚ=ΔS at constant pressure|qᵥ=ΔG at constant volume
+Gibbs energy|ΔG=ΔH+TΔS|ΔG>0 indicates spontaneity at constant T and P|ΔG=TΔH−ΔS
+molarity and molality|Molarity is moles per kg of solvent; molality is per litre of solution|Molality changes with temperature because it uses volume|Molarity is mass of solute per litre of solvent
+Raoult's law|pᵢ=xᵢ/pᵢ°|pᵢ=pᵢ°/xᵢ|Partial vapour pressure is independent of mole fraction
+colligative properties|Colligative properties depend on the chemical identity of solute particles|ΔTf=Kf/m|Osmotic pressure π=C/RT
+dynamic equilibrium|At equilibrium both forward and reverse reactions stop|At equilibrium reactant and product concentrations must be equal|At equilibrium the forward rate exceeds the reverse rate
+the equilibrium constant|Kc=[A]^a[B]^b/[C]^c[D]^d|Pure solids must be included in Kc|Kc=[C]+[D]/[A]+[B]
+pH and ionic product of water|pH=log[H⁺]|Kw=10⁻⁷ at 25°C|Kw=[H⁺]/[OH⁻]
+the galvanic cell|Reduction occurs at the anode of a galvanic cell|Electrons flow from cathode to anode externally|Electrons travel through the salt bridge
+cell potential and Gibbs energy|E°cell=E°anode−E°cathode|ΔG°=+nFE°cell|ΔG°=−nF/E°cell
+the Nernst equation|E=E°+(0.0591/n)log Q|E=E°−(0.0591×n)log Q|E=E°−(0.0591/n)Q
+rate laws|Rate-law exponents always equal stoichiometric coefficients|Overall order is m×n|Reaction order can never be zero
+first-order kinetics|t½=0.693k|First-order half-life is proportional to initial concentration|k=(2.303/t)log((a−x)/a)
+the Arrhenius equation|k=Ae^(Ea/RT)|k=A/Ea|k=Ae^(−RT/Ea)
+p-block elements|p-block differentiating electron enters a d-subshell|p-block comprises groups 3 to 12|All p-block elements are metals
+the inert pair effect|Inert pair effect is the reluctance of d electrons to bond in light elements|Inert pair effect becomes weaker down a p-block group|It makes +4 more stable than +2 for lead
+trends in p-block oxides|All p-block oxides are basic|Oxidation states are identical in every p-block group|Acidic character of oxides generally decreases across a period
+transition elements|Transition elements have completely filled d-subshells in all their ions|Transition elements belong to groups 13 to 18|Zinc is a typical transition element with a partly filled d-subshell
+colour and magnetism of transition ions|Transition-metal ions are coloured because of nuclear transitions|Paramagnetism arises when all electrons are paired|Sc³⁺ is strongly coloured owing to d–d transitions
+lanthanoid contraction|Lanthanoid contraction is an increase in size across the series|It arises from very strong shielding by 4f electrons|It occurs across the alkali metals
+coordination number|Coordination number is the number of ligands in every complex|Coordination number equals the oxidation state of the metal|Counter ions are counted in the coordination number
+isomerism in coordination compounds|Coordination compounds cannot show optical isomerism|Linkage isomerism needs only monodentate ligands with one donor atom|Ionisation isomers have different metal ions
+crystallisation|Crystallisation separates solids using differences in boiling point|Crystallisation needs impurities and compound to be equally soluble|Crystallisation is used only for gases
+distillation and chromatography|Distillation separates liquids by differences in density alone|Chromatography separates using nuclear charge|Simple distillation works best for liquids with equal boiling points
+Lassaigne's test|Lassaigne's test converts ionic elements into covalent compounds|It detects only carbon and hydrogen|Fusion is carried out with metallic copper
+carbon bonding and classification|Carbon is divalent and mainly forms ionic bonds|Organic compounds are classified by molar mass alone|Carbon cannot bond to other carbon atoms
+bond cleavage|Homolytic cleavage forms ions|Heterolytic cleavage forms two free radicals|Homolysis gives both electrons to one atom
+inductive effect and resonance|Inductive effect operates through conjugated p orbitals only|Resonance moves atoms between contributing structures|Inductive effect grows stronger with distance
+classes of hydrocarbons|Alkanes contain C=C and alkenes contain C≡C|Alkynes are saturated hydrocarbons|Aromatic compounds lack π electrons
+Markovnikov addition|H adds to the carbon that has fewer H atoms|The rule applies to symmetrical alkenes to give two products|Peroxide effect is the usual ionic Markovnikov addition
+reactions of benzene|Benzene mainly undergoes electrophilic addition under usual conditions|Nitration of benzene uses dilute NaOH|Benzene undergoes nucleophilic substitution most readily
+the C–X bond|The C–X bond is non-polar|Carbon in C–X is nucleophilic|The halogen carries a partial positive charge
+SN1 and SN2 rates|SN1 rate depends on both substrate and nucleophile|SN2 rate depends only on substrate concentration|SN2 proceeds through a free carbocation
+environmental effects of halogen compounds|DDT is rapidly biodegradable|Freons help to build up the ozone layer|No halogen compound persists in the environment
+alcohols, phenols and ethers|Phenols have –OH on a saturated alkyl carbon|Ethers contain the R–CO–R′ group|Alcohols contain the R–COOH group
+aldehydes and ketones|Ketones are generally more reactive than aldehydes to nucleophilic addition|Only aldehydes contain a carbonyl group|Carbonyl compounds contain a C–O single bond only
+acidity of carboxylic acids|Carboxylic acids are acidic because carboxylate is destabilised|Carboxylic acids are weaker acids than alcohols|Their acidity arises from a lone pair on carbon
+amines|Amines are derivatives of methane with H replaced by halogen|Amines are derivatives of water|Amines contain no nitrogen
+classification of amines|Primary amines have three carbon groups on nitrogen|Secondary amines have one carbon group on nitrogen|Amine class depends on the number of carbons in the longest chain
+diazonium salts|Aliphatic tertiary amines give stable diazonium salts|Aromatic diazonium salts are prepared by strong heating|Diazonium salts form from amines and sulphuric acid without nitrous acid
+carbohydrates|Carbohydrates include only monosaccharides|Polysaccharides are the simplest sugar units|Carbohydrates are polymers of amino acids
+amino acids and proteins|Amino acids join through glycosidic bonds to form proteins|Proteins are polymers of nucleotides|Amino acids join through phosphodiester bonds
+DNA and RNA|DNA contains ribose and uracil|RNA contains deoxyribose and thymine|DNA and RNA have identical sugars and bases
+functional-group tests|These tests rely only on measuring mass|A single reagent identifies every functional group|Functional-group tests involve no chemical change
+acid-base indicators|The indicator range must lie far from the equivalence pH|Any indicator suits every acid-base titration|The indicator acts as the titrant
+salt analysis|Salt analysis identifies only anions|Precipitation is never used to identify cations|Salt analysis relies only on the melting point
+criteria of animal classification|Animals are classified solely by body colour and size|Germ layers are irrelevant to animal classification|Symmetry and coelom are used only for plants
+the coelom|A true coelom is lined only by endoderm|A pseudocoelom is completely lined by mesoderm|Acoelomates have the largest true coelom
+chordate characters|Chordates have a ventral solid nerve cord|Chordates lack a notochord at every stage|Pharyngeal gill slits occur only in invertebrates
+meristematic and permanent tissues|Permanent tissues divide more actively than meristems|Meristematic cells are fully differentiated|Meristems are made of dead cells
+plant organ modifications|Modifications are random damage with no function|Only roots can be modified in plants|Tendrils are modifications used mainly for gas exchange
+identifying plant families|Plant families are identified only by leaf colour|Floral characters are not used in family identification|Aestivation refers to the arrangement of ovules in the ovary
+the cell and prokaryotes|Prokaryotes have a membrane-bound nucleus|Tissue is the basic unit of life|Prokaryotic cells lack ribosomes
+semi-autonomous organelles|Ribosomes and lysosomes are semi-autonomous organelles with DNA|Mitochondria lack their own DNA|Golgi bodies have circular DNA and ribosomes
+mitosis and meiosis|Mitosis halves the chromosome number|Meiosis produces two identical diploid cells|Crossing over is a regular feature of mitosis
+sites of photosynthetic reactions|Light reactions occur in stroma and Calvin cycle in thylakoids|The Calvin cycle occurs in mitochondria|Light reactions occur on the outer chloroplast membrane
+C₄ plants|C₄ plants first fix CO₂ using RuBisCO in mesophyll cells|The first stable product in C₄ plants is a three-carbon PGA|PEP carboxylase fixes O₂ in C₄ plants
+sites of cellular respiration|Glycolysis occurs in the mitochondrial matrix|Krebs cycle occurs in the cytoplasm of eukaryotes|ETS is located on the outer mitochondrial membrane
+alveoli and gas exchange|Alveoli have thick dry walls with a small area|O₂ diffuses from blood into alveoli during normal exchange|Alveolar gas exchange is mainly active transport
+double circulation|The human heart shows single circulation|The pulmonary circuit supplies the whole body|The systemic circuit carries blood only to the lungs
+urine formation|Urine forms by filtration alone|Glucose is normally secreted in large amounts into urine|Selective reabsorption occurs in the urinary bladder
+double fertilisation|Double fertilisation involves two egg cells|Triple fusion involves three male gametes|Syngamy produces the triploid endosperm
+spermatogenesis and oogenesis|Spermatogenesis occurs in the epididymis|Oogenesis begins only at puberty|Oogenesis is completed entirely before birth
+reproductive health measures|Contraception has no role in reproductive health|STIs cannot be prevented|Reproductive health concerns only treatment of infertility
+Mendel's law of segregation|Allele pairs stay together in every gamete|Genes blend permanently in the F1 generation|Segregation occurs during fertilisation
+DNA replication strands|Each daughter DNA has two newly synthesised strands|One daughter DNA gets both parental strands|Replication produces dispersed old and new pieces in each strand
+the Hardy–Weinberg equation|p²+pq+q²=1 for two alleles|p+q=2 for two alleles|2p+2q=1 describes genotype frequencies
+innate and acquired immunity|Innate immunity is highly specific with memory|Acquired immunity cannot develop memory|Skin barriers are part of acquired immunity
+the action of antibiotics|Antibiotics act against viruses, not bacteria|Antibiotics are equally effective against all pathogens|Antibiotics are antibodies made by B cells
+uses of microbes|Microbes have no industrial use|Sewage treatment uses no microorganisms|Biogas is produced mainly by green algae
+recombinant DNA technology|It joins proteins from different sources using lipids|Vectors are used to destroy foreign DNA|Recombinant DNA can only combine DNA from one individual
+steps of PCR|PCR consists of transcription, splicing and translation|Annealing is the step that separates the DNA strands|PCR amplifies proteins rather than DNA
+Bt crops|Bt crops express toxins from a fungus|Cry proteins are herbicides made by plants naturally|Bt stands for Bacillus tuberculosis
+population interactions|Mutualism is (−/−) and competition is (+/+)|Commensalism is (+/−)|Parasitism is (+/+)
+energy flow between trophic levels|Energy in an ecosystem is recycled completely to producers|All energy passes to the next trophic level|Energy flows from consumers back to the Sun
+levels of biodiversity|Biodiversity refers only to the number of species|Genetic variation is not part of biodiversity|Biodiversity excludes ecosystems
+position, displacement and distance|Position, displacement and distance are identical quantities|Distance is a vector quantity|Displacement can never be zero after motion
+resolving vectors|Components are resolved only along parallel axes|A component can exceed the magnitude of its vector in rectangular resolution|Resolving a vector changes the vector itself
+stress and strain|Stress is deformation per unit length|Strain is force per unit area|Strain is measured in newton
+pressure in a static fluid|Pressure decreases with depth: P=P₀−ρgh|Pressure at a depth is independent of fluid density|Pressure is the same at all depths
+heat and temperature|Heat and temperature are the same quantity|Temperature is energy in transit|Heat is the state variable read by a thermometer
+magnetic force direction|Magnetic force is F=q(B×v)|Magnetic force is parallel to the velocity|Magnetic force is F=qE for a charge in a magnetic field
+magnetic field lines|Magnetic field lines start on north and end at infinity without closing|Magnetic field lines cross at strong points|Magnetic field lines exist only outside a magnet
+sign convention in optics|Each term of a mirror formula may use a different convention|All distances are always taken as positive|Sign convention matters only for lenses
+interference|Interference creates energy at bright fringes from nothing|Stable interference needs incoherent sources|Interference is the bending of light at a single surface
+equilibrium concentrations|At equilibrium concentrations must be equal|At equilibrium reactions cease|At equilibrium the reverse rate is zero
+pH of dilute solutions|pH=[H⁺]×10⁻¹⁴|pH=+ln[H⁺]|pH=−log[OH⁻]
+how the inductive effect acts|Inductive effect operates through pi bonds and grows with distance|Inductive effect needs no bonds|Inductive effect is a complete transfer of electrons
+acidity of phenols|Alcohols are more acidic than phenols because alkoxide is resonance-stabilised|Phenoxide ion has no resonance|Phenols are basic compounds
+the carbonyl carbon|The carbonyl carbon is nucleophilic|The C=O bond is non-polar|The carbonyl oxygen carries a partial positive charge
+resonance in carboxylate ions|The carboxylate ion is less stable than the alkoxide ion|The carboxylate charge is fixed on one oxygen|Carboxylic acid acidity comes from steric strain
+basicity of amines|Amines are basic because nitrogen has no lone pair|Amines are basic because they donate protons readily|Amine basicity comes from an empty orbital on nitrogen
+the nature of a flower|A flower is a modified root for storage|A flower is a modified leaf used only for photosynthesis|A flower is specialised for vegetative reproduction
+xylem and phloem|Phloem mainly conducts water and xylem carries organic solutes|Both tissues transport only gases|Xylem translocates sucrose from leaves
+interphase|DNA replication occurs in M phase|Interphase includes prophase and metaphase|DNA replication occurs in G₁ phase
+where light reactions and Calvin cycle occur|The Calvin cycle occurs in thylakoid lumen|Light reactions occur in the cytoplasm|Both occur in the mitochondrial matrix
+glycolysis|Glycolysis occurs in mitochondria and yields CO₂|Glycolysis converts pyruvate to glucose|Glycolysis needs oxygen at every step
+the definition of growth|Growth is a reversible swelling of cells|Growth is any loss of mass|Growth does not involve size, mass or cell number
+the basis of gas exchange|Gas exchange occurs by diffusion against partial-pressure gradients|Respiratory gases move only by active pumps|Gas exchange needs no pressure difference
+chambers of the human heart|The human heart has two chambers and single circulation|The human heart has three chambers|The four chambers communicate freely across the septum
+the functional unit of the kidney|The neuron is the functional unit of the kidney|The ureter is the structural unit of the kidney|The alveolus is the functional unit of the kidney
+skeletal muscle contraction|Actin and myosin filaments themselves shorten during contraction|Contraction needs no calcium ions|The A band shortens while the I band stays constant
+the nerve impulse|A nerve impulse is a flow of blood along the axon|Membrane potential never changes during an impulse|A nerve impulse is purely a mechanical vibration
+endocrine glands|Endocrine glands release hormones through ducts to the skin|Hormones act on every cell equally|Endocrine glands secrete digestive enzymes into the gut
+the site of human fertilisation|Fertilisation normally occurs in the uterus|Fertilisation normally occurs in the ovary|Fertilisation normally occurs in the cervix
+the meaning of reproductive health|It means only the absence of infertility|It covers only physical aspects|It refers only to contraception
+semiconservative replication|DNA replication is conservative|DNA replication is dispersive|DNA replication does not need a template
+what evolution involves|Evolution is change within one individual's lifetime only|Evolution involves no heritable variation|Populations never change across generations
+uses of microorganisms|All microorganisms only cause disease|Microorganisms cannot be used in industry|Biocontrol excludes the use of microbes
+restriction enzymes|Restriction enzymes join DNA fragments|Restriction enzymes cut DNA at random sites only|Restriction enzymes synthesise RNA primers
+population attributes|Natality means death rate|An individual organism has an age distribution|Density is unrelated to area or volume
+direction of energy flow|Energy flow is cyclic in ecosystems|Energy moves from decomposers back to the Sun|Energy flow increases at each trophic level
+the levels at which biodiversity exists|Biodiversity exists only at the species level|Biodiversity excludes genetic variation|Biodiversity applies only to animals
